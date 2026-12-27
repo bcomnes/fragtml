@@ -12,6 +12,8 @@ A safe-by-default, string-generating HTML tagged template library with inline fr
 
 `fragtml` is inspired by `common-tags` HTML formatting behavior and by htmx-style [template fragments](https://htmx.org/essays/template-fragments/). It lets you keep a full template and its partial update fragments together in one JavaScript template function.
 
+For Fastify integration, see [fastify-fragtml](https://github.com/bcomnes/fastify-fragtml).
+
 The practical benefits of inline fragments are still being assessed against function-based composition. Fragments can reduce indirection in large templates by keeping related partial update targets in place, but they also increase type complexity compared with function-based partials.
 
 ## Why fragments?
